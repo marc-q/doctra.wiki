@@ -1,3 +1,0 @@
-* [[Home|Home]
-* [[Code Doc|Code-Doc]
-    * [[doctra_c|doctra_c]
