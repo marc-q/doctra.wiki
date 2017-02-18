@@ -1,5 +1,3 @@
-# doctra.c
-
 print_spn
 =========
 
