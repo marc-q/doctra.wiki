@@ -1,7 +1,3 @@
-> :warning: Warning
->
->This page is currently under construction!
-
 For each function place the following block above it and change it to fit your function.
 
 ```C
