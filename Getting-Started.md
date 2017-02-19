@@ -33,3 +33,12 @@ adder (int a, int b)
   return a + b;
 }
 ```
+
+To get the documentation for the file above, use the following command.
+
+```SH
+$ ./doctra test.c test.md
+```
+
+After the command finishes, there should be another file named test.md.
+This file contains the documentation in github markdown format.
