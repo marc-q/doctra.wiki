@@ -4,4 +4,4 @@
     * [src/config.c](https://github.com/marc-q/doctra/wiki/config.c)
     * [src/object.c](https://github.com/marc-q/doctra/wiki/object.c)
     * [src/parser.c](https://github.com/marc-q/doctra/wiki/parser.c)
-    * [src/export_md.c](https://github.com/marc-q/doctra/wiki/export_md.c)
+    * [src/exporters/export_md.c](https://github.com/marc-q/doctra/wiki/export_md.c)
