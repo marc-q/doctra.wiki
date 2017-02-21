@@ -1,5 +1,3 @@
-Welcome to the doctra wiki!
-
 [[https://github.com/marc-q/doctra/blob/master/doc/wiki_header.png|alth=Logo]]
 
 # What is Doctra?
