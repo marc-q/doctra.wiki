@@ -1,5 +1,7 @@
-For each function place the following block above it and change it to fit your function.
+In order to use Doctra for documenting your code, you must follow the rules described on this page.
 
+##Documenting Functions
+To add a function to the documentation, insert the following text above the function and change it to the details of your function.
 ```C
 /**
  * function()
@@ -11,8 +13,7 @@ For each function place the following block above it and change it to fit your f
  * Return: A simple description of the return value.
  */
 ```
-
-## Example
+###Example
 ```C
 /**
  * adder()
