@@ -1,6 +1,7 @@
 * [Home](https://github.com/marc-q/doctra/wiki)
 * [Getting Started](https://github.com/marc-q/doctra/wiki/Getting-Started)
 * [Code Doc](https://github.com/marc-q/doctra/wiki/Code-Doc)
+    * [src/strlist.c](https://github.com/marc-q/doctra/wiki/strlist.c)
     * [src/config.c](https://github.com/marc-q/doctra/wiki/config.c)
     * [src/object.c](https://github.com/marc-q/doctra/wiki/object.c)
     * [src/parser.c](https://github.com/marc-q/doctra/wiki/parser.c)
