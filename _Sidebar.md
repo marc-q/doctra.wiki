@@ -5,5 +5,6 @@
     * [src/config.c](https://github.com/marc-q/doctra/wiki/config.c)
     * [src/object.c](https://github.com/marc-q/doctra/wiki/object.c)
     * [src/objects/object_function.c](https://github.com/marc-q/doctra/wiki/object_function.c)
+    * [src/objects/object_struct.c](https://github.com/marc-q/doctra/wiki/object_struct.c)
     * [src/parser.c](https://github.com/marc-q/doctra/wiki/parser.c)
     * [src/exporters/export_md.c](https://github.com/marc-q/doctra/wiki/export_md.c)
