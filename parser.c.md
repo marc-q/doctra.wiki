@@ -1,3 +1,5 @@
+
+
 strspn_c
 ========
 A simple shortcut.
@@ -24,6 +26,39 @@ Parses fields of a function object.
 -------- | ---------------
 conf | The configuration.
 func | Function object.
+cursor | String to parse.
+
+**Returns**
+none
+
+parse_struct
+============
+Parses fields of a struct object.
+
+
+**Parameters**
+
+**Name** | **Description**
+-------- | ---------------
+conf | The configuration.
+struc | Struct object.
+cursor | String to parse.
+
+**Returns**
+none
+
+parse_object
+============
+Parses a object type and initialize it.
+
+
+**Parameters**
+
+**Name** | **Description**
+-------- | ---------------
+conf | The configuration.
+fields | Element object.
+type | The object type will be stored here.
 cursor | String to parse.
 
 **Returns**
