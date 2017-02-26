@@ -2,6 +2,7 @@
 * [Getting Started](https://github.com/marc-q/doctra/wiki/Getting-Started)
 * [Code Doc](https://github.com/marc-q/doctra/wiki/Code-Doc)
     * [src/strlist](https://github.com/marc-q/doctra/wiki/strlist)
+    * [src/string_utils](https://github.com/marc-q/doctra/wiki/string_utils)
     * [src/config](https://github.com/marc-q/doctra/wiki/config)
     * [src/object](https://github.com/marc-q/doctra/wiki/object)
     * [src/node](https://github.com/marc-q/doctra/wiki/node)
