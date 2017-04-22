@@ -1,4 +1,4 @@
-[[https://github.com/marc-q/doctra/blob/master/doc/wiki_header.png|alth=Logo]]
+[[https://github.com/marc-q/doctra/blob/master/docs/wiki_header.png|alth=Logo]]
 
 # What is Doctra?
 Doctra is an open source code documentation-tool, written in C.
